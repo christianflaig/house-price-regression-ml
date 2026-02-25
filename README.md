@@ -80,8 +80,6 @@ Beispielsweise zeigt ein negativer Koeffizient beim Alter des Gebäudes einen we
 
 ## Ausführung
 
-## Ausführung
-
 ```bash
 pip install -r requirements.txt
 python main.py
