@@ -50,10 +50,11 @@ Zur Bewertung des Modells werden folgende Metriken verwendet:
 	•	R² (Bestimmtheitsmaß) – erklärte Varianz des Zielwerts
 
 Beispielausgabe:
-
+```
 MAE: 32,030 €
 RMSE: 39,349 €
 R²: 0.9582
+```
 
 Interpretation:
 
